@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto — CCARS</title>
+  <meta name="description" content="Inicia tu proceso de evaluación con CCARS. Confidencial, sin compromiso. Gran Área Metropolitana, Costa Rica." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo"><span class="logo-accent">CCARS</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="programas.html">Programas</a></li>
+        <li><a href="modelo.html">Modelo Clínico</a></li>
+        <li><a href="equipo.html">Equipo</a></li>
+        <li><a href="contacto.html" class="btn-nav active">Iniciar Proceso</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="container">
+      <h1>Dar el primer paso</h1>
+      <p>Escríbenos con total confidencialidad. Te respondemos en menos de 24 horas.</p>
+    </div>
+  </div>
+
+  <!-- CONTACTO PRINCIPAL -->
+  <section class="section">
+    <div class="container">
+      <div class="contacto-layout">
+
+        <div class="contacto-info">
+          <h2>¿Cómo podemos ayudarte?</h2>
+          <p>Ya sea que busques ayuda para ti o para un ser querido, el primer paso es una conversación confidencial. No hay compromisos ni juicios — solo escuchamos y orientamos.</p>
+
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon">📍</div>
+              <div>
+                <h4>Ubicación</h4>
+                <p>Gran Área Metropolitana (GAM)<br>San José, Costa Rica</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">📧</div>
+              <div>
+                <h4>Correo electrónico</h4>
+                <p>info@ccars.cr<br><em style="font-size: 12px; color: #9ca3af;">(próximamente disponible)</em></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">💬</div>
+              <div>
+                <h4>WhatsApp</h4>
+                <p>Número disponible próximamente<br><em style="font-size: 12px; color: #9ca3af;">Canal preferido para primer contacto</em></p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon">🕐</div>
+              <div>
+                <h4>Horario de atención</h4>
+                <p>Lunes a viernes: 8:00 am – 7:00 pm<br>Sábados: 8:00 am – 12:00 pm</p>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 40px; background: var(--teal-lt); border-radius: 12px; padding: 28px 24px;">
+            <h4 style="font-size: 15px; font-weight: 600; color: var(--navy); margin-bottom: 8px;">🔒 Confidencialidad garantizada</h4>
+            <p style="font-size: 14px; color: var(--gray); line-height: 1.6;">Toda comunicación con CCARS es estrictamente confidencial. No compartimos ningún dato con terceros. Tu proceso de evaluación y tratamiento solo es conocido por el equipo clínico que te atiende.</p>
+          </div>
+        </div>
+
+        <div>
+          <div class="form-card">
+            <h3>Solicitar evaluación inicial</h3>
+            <p>Completa este formulario y un miembro de nuestro equipo te contactará en menos de 24 horas.</p>
+
+            <form id="contactForm" name="contacto-ccars" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+              <input type="hidden" name="form-name" value="contacto-ccars" />
+              <p style="display:none"><input name="bot-field" /></p>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="nombre">Nombre *</label>
+                  <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+                </div>
+                <div class="form-group">
+                  <label for="apellido">Apellido *</label>
+                  <input type="text" id="apellido" name="apellido" placeholder="Tu apellido" required />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Correo electrónico *</label>
+                <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="telefono">Teléfono / WhatsApp</label>
+                <input type="tel" id="telefono" name="telefono" placeholder="+506 8888-8888" />
+              </div>
+
+              <div class="form-group">
+                <label for="para">¿Para quién es la consulta? *</label>
+                <select id="para" name="para" required>
+                  <option value="">Seleccionar...</option>
+                  <option value="propio">Para mí</option>
+                  <option value="familiar">Para un familiar</option>
+                  <option value="otro">Otro</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="programa">Programa de interés</label>
+                <select id="programa" name="programa">
+                  <option value="">No sé aún (la evaluación lo determina)</option>
+                  <option value="pab">PAB — Ambulatorio Básico (12 sem.)</option>
+                  <option value="pai">PAI — Ambulatorio Intensivo (16 sem.)</option>
+                  <option value="pap">PAP — Ambulatorio Parcial (20 sem.)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="mensaje">Mensaje (opcional)</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Cuéntanos brevemente tu situación o cualquier pregunta que tengas..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="contacto_preferido">¿Cómo prefieres que te contactemos?</label>
+                <select id="contacto_preferido" name="contacto_preferido">
+                  <option value="email">Por correo electrónico</option>
+                  <option value="whatsapp">Por WhatsApp</option>
+                  <option value="llamada">Llamada telefónica</option>
+                </select>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center; font-size: 16px; padding: 16px;">
+                Enviar solicitud
+              </button>
+              <p class="form-note">Al enviar este formulario aceptas nuestra política de privacidad. Tu información nunca será compartida con terceros.</p>
+            </form>
+
+            <div class="form-success" id="formSuccess">
+              <div style="font-size: 40px; margin-bottom: 12px;">✅</div>
+              <h4>¡Recibimos tu solicitud!</h4>
+              <p>Un miembro de nuestro equipo te contactará en menos de 24 horas al medio de contacto que indicaste.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESO DE ADMISIÓN -->
+  <section class="proceso-admision">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Qué sigue después</p>
+        <h2>El proceso de admisión en 5 pasos</h2>
+        <p class="section-desc">Desde tu primer mensaje hasta el inicio del programa, te acompañamos en cada paso.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h4>Contacto</h4>
+          <p>Envías el formulario o nos escribes por WhatsApp.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h4>Respuesta</h4>
+          <p>Te contactamos en menos de 24 h para agendar evaluación.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h4>Evaluación</h4>
+          <p>Entrevista clínica confidencial con psicólogo/a especializado/a.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h4>Plan</h4>
+          <p>Diseño de tu plan individualizado con el equipo.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <h4>Inicio</h4>
+          <p>Comienzas el programa en la fecha que acordemos juntos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Preguntas frecuentes</p>
+        <h2>Lo que más nos preguntan</h2>
+      </div>
+      <div style="max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px;">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿La evaluación inicial tiene costo?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>La consulta de orientación inicial es gratuita. En ella te explicamos cómo funciona CCARS, respondemos tus preguntas y determinamos si el programa es adecuado para tu situación. La evaluación diagnóstica formal tiene un costo que se informa en esa primera conversación.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿Cuánto tiempo dura el primer contacto?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>La primera llamada o reunión de orientación generalmente dura entre 30 y 45 minutos. No hay prisa. Queremos que puedas hacer todas tus preguntas y salir con claridad sobre los pasos a seguir.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿El tratamiento es ambulatorio? ¿No necesito internarme?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Correcto. CCARS es un centro exclusivamente ambulatorio. No tienes que internarte. Asistes a las sesiones y al finalizar regresas a tu casa, trabajo y vida cotidiana. Esto es posible porque nuestros programas están diseñados específicamente para brindar atención clínica de alta calidad en modalidad ambulatoria.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿Pueden saberlo mis empleadores o familiares?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>No, a menos que tú lo decidas. La confidencialidad es absoluta. Solo el equipo clínico que te atiende directamente conoce tu situación. Nunca contactamos a terceros sin tu consentimiento expreso y por escrito.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿Cómo sé qué programa me corresponde?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>La evaluación diagnóstica determina el nivel adecuado. No debes preocuparte por esto antes de contactarnos. El equipo clínico evalúa la severidad del TUS, tu contexto, historial y necesidades, y recomienda el programa más apropiado para tu caso específico.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            ¿Atienden a familiares de la persona con TUS?
+            <span class="faq-icon">+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí. La intervención familiar es un componente importante de nuestros programas (especialmente PAI y PAP). También podemos orientar a familiares que buscan cómo ayudar a un ser querido antes de que este tome la decisión de iniciar tratamiento.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-accent">CCARS</span>
+        <p>Caribbean & Central American<br>Recovery Services</p>
+        <p class="footer-location">Gran Área Metropolitana, Costa Rica</p>
+      </div>
+      <div class="footer-links">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="programas.html">Programas</a></li>
+          <li><a href="modelo.html">Modelo Clínico</a></li>
+          <li><a href="equipo.html">Equipo</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <p>¿Tienes preguntas?</p>
+        <a href="contacto.html" class="btn btn-ghost btn-sm">Escríbenos</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 CCARS. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
